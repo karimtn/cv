@@ -13,6 +13,12 @@ Site CV bilingue (français / anglais) avec six profils ciblés :
 | Développeur Back-End JavaScript Senior | `#fr-back` · [PDF](pdf/back-fr.pdf) | `#en-back` · [PDF](pdf/back-en.pdf) |
 | Développeur Front-End JavaScript Senior | `#fr-front` · [PDF](pdf/front-fr.pdf) | `#en-front` · [PDF](pdf/front-en.pdf) |
 
+Profil caché (accessible par son adresse, absent de la liste du site) :
+
+| Profil | Français | English |
+| --- | --- | --- |
+| Forward Deployed Engineer · Agents IA | `#fr-fde` · [PDF](pdf/fde-fr.pdf) | `#en-fde` · [PDF](pdf/fde-en.pdf) |
+
 Le site tient dans un seul fichier, `index.html`. Ajoutez le code du profil à la fin de l'adresse pour ouvrir directement le bon CV dans la bonne langue.
 
 Les PDF du dossier `pdf/` sont générés depuis la version imprimable du site (`index.html?print#fr-lead`, puis impression A4).
