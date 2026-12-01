@@ -18,11 +18,11 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
 2. Régénérer les PDF (12 fichiers) avec Chrome sans tête :
    ```bash
-   for r in lead staff ia fde fullstack back front; do for l in fr en; do
+   for r in lead staff ia fde swe fullstack back front; do for l in fr en; do
      google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
        --virtual-time-budget=3000 --print-to-pdf=pdf/$r-$l.pdf "file://$PWD/index.html?print#$l-$r"
    done; done
    ```
-   Les profils IA et FDE doivent tenir sur **2 pages** ; vérifier le rendu.
-   Le profil `fde` (Forward Deployed Engineer) est caché : pas dans `ORDER`, accessible par `#fr-fde` / `#en-fde`.
+   Les profils IA, FDE et SWE doivent tenir sur **2 pages** ; vérifier le rendu.
+   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
 3. Pousser `main`, puis `main:gh-pages` (le site est publié depuis `gh-pages`).
