@@ -22,6 +22,7 @@ Profils cachés (accessibles par son adresse, absent de la liste du site) :
 | Tech Lead Full-Stack JS/TS (Node.js · React · MongoDB) | `#fr-tljs` · [PDF](pdf/tljs-fr.pdf) | `#en-tljs` · [PDF](pdf/tljs-en.pdf) |
 | Lead Full-Stack Engineer · Node.js (Berlin / Lisbonne, AWS) | `#fr-lnode` · [PDF](pdf/lnode-fr.pdf) | `#en-lnode` · [PDF](pdf/lnode-en.pdf) |
 | Lead Développeur Full-Stack Java / Angular | `#fr-java` · [PDF](pdf/java-fr.pdf) | `#en-java` · [PDF](pdf/java-en.pdf) |
+| Senior Backend & AI Engineer · marché allemand | `#fr-de` · [PDF](pdf/de-fr.pdf) | `#en-de` · [PDF](pdf/de-en.pdf) |
 
 Le site tient dans un seul fichier, `index.html`. Ajoutez le code du profil à la fin de l'adresse pour ouvrir directement le bon CV dans la bonne langue.
 
