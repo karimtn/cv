@@ -17,13 +17,13 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 ## Modifier le CV
 
 1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
-2. Régénérer les PDF (18 fichiers) avec Chrome sans tête :
+2. Régénérer les PDF (20 fichiers) avec Chrome sans tête :
    ```bash
-   for r in lead staff ia fde swe tljs fullstack back front; do for l in fr en; do
+   for r in lead staff ia fde swe tljs lnode fullstack back front; do for l in fr en; do
      google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
        --virtual-time-budget=3000 --print-to-pdf=pdf/$r-$l.pdf "file://$PWD/index.html?print#$l-$r"
    done; done
    ```
-   Les profils IA, FDE, SWE et TLJS doivent tenir sur **2 pages** ; vérifier le rendu.
-   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
+   Les profils IA, FDE, SWE, TLJS et LNODE doivent tenir sur **2 pages** ; vérifier le rendu.
+   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
 3. Pousser `main`, puis `main:gh-pages` (le site est publié depuis `gh-pages`).
