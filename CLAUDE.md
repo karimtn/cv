@@ -8,6 +8,8 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 
 ## Faits à respecter
 
+- Java : API REST Spring Boot + JPA (front Angular et app mobile), Jenkins, SonarQube, chez **French Co** (2018–2020), confirmé par Karim. Visible uniquement dans le profil caché `java` (titre French Co surchargé via `tv`). Pas chez Proxym IT.
+
 - **Autorisation de travail** : éligible à la **carte bleue européenne (Passeport Talent)**, sans opposabilité de la situation de l'emploi. **Pas** « salarié qualifié » : Karim n'a pas de diplôme français. Seuil de salaire carte bleue 2026 : 59 373 € brut/an (à revérifier à chaque nouvelle année).
 - Diplôme : ingénieur ESPRIT (Tunis, 2007–2010). Localisation affichée : Paris (relocalisation en cours).
 - MongoDB : utilisé chez Les Argonautes (avec Node.js).
@@ -19,11 +21,11 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
 2. Régénérer les PDF (22 fichiers) avec Chrome sans tête :
    ```bash
-   for r in lead staff ia fde swe tljs lnode aipe fullstack back front; do for l in fr en; do
+   for r in lead staff ia fde swe tljs lnode aipe java fullstack back front; do for l in fr en; do
      google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
        --virtual-time-budget=3000 --print-to-pdf=pdf/$r-$l.pdf "file://$PWD/index.html?print#$l-$r"
    done; done
    ```
-   Les profils IA, FDE, SWE, TLJS, LNODE et AIPE doivent tenir sur **2 pages** ; vérifier le rendu.
-   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) ainsi que `aipe` (AI Product Engineer, fait pour l'offre d'Édouard Ladroit : marketplace travel, agents LLM, evals) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
+   Les profils IA, FDE, SWE, TLJS, LNODE, AIPE et JAVA doivent tenir sur **2 pages** ; vérifier le rendu.
+   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) ainsi que `aipe` (AI Product Engineer, fait pour l'offre d'Édouard Ladroit : marketplace travel, agents LLM, evals) et `java` (Lead Full-Stack Java / Angular, fait pour les offres Java/Angular de Lyon) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
 3. Pousser `main`, puis `main:gh-pages` (le site est publié depuis `gh-pages`).
