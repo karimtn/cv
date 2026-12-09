@@ -20,16 +20,20 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 
 Profil caché pour le marché allemand, construit sur le profil Staff : lieu « Tunis · relocalisation en Allemagne », **Blue Card allemande** (spécialiste IT, seuil réduit 2026 : 45 934,20 € brut/an, à revérifier chaque année), anglais comme langue de travail. Son lieu, son autorisation et ses langues viennent de `locv`, `permitv` et `langsv`, ses projets de `pj` et ses compétences IA de `SK.aide`. Le niveau d'allemand n'est pas encore indiqué.
 
+## Profil Team Lead (`tle`)
+
+Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : management d'équipe, pas de décisions techniques. L'offre demande 2 ans de management hiérarchique (entretiens individuels, évaluations, rémunération, recrutement). Le CV n'affirme que ce qui est connu : 4 développeurs encadrés et accompagnés chez NEXT (1 an 9 mois), CI/CD et Docker introduits, workflow IA chez autobiz. Ne pas ajouter d'entretiens individuels, d'évaluations ou de recrutement sans confirmation de Karim.
+
 ## Modifier le CV
 
 1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
-2. Régénérer les PDF (26 fichiers) avec Chrome sans tête :
+2. Régénérer les PDF (28 fichiers) avec Chrome sans tête :
    ```bash
-   for r in lead staff ia fde swe tljs lnode aipe java de fullstack back front; do for l in fr en; do
+   for r in lead staff ia fde swe tljs lnode aipe java de tle fullstack back front; do for l in fr en; do
      google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
        --virtual-time-budget=3000 --print-to-pdf=pdf/$r-$l.pdf "file://$PWD/index.html?print#$l-$r"
    done; done
    ```
-   Les profils IA, FDE, SWE, TLJS, LNODE, AIPE, JAVA et DE doivent tenir sur **2 pages** ; vérifier le rendu.
-   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) ainsi que `aipe` (AI Product Engineer, fait pour l'offre d'Édouard Ladroit : marketplace travel, agents LLM, evals) et `java` (Lead Full-Stack Java / Angular, fait pour les offres Java/Angular de Lyon) et `de` (marché allemand) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
+   Les profils IA, FDE, SWE, TLJS, LNODE, AIPE, JAVA, DE et TLE doivent tenir sur **2 pages** ; vérifier le rendu.
+   Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) ainsi que `aipe` (AI Product Engineer, fait pour l'offre d'Édouard Ladroit : marketplace travel, agents LLM, evals) et `java` (Lead Full-Stack Java / Angular, fait pour les offres Java/Angular de Lyon) et `de` (marché allemand) et `tle` (Engineering Team Lead, fait pour l'offre arculus à Munich ; mêmes lieu, autorisation et langues que `de`) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
 3. Pousser `main`, puis `main:gh-pages` (le site est publié depuis `gh-pages`).
