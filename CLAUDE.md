@@ -22,7 +22,7 @@ Profil caché pour le marché allemand, construit sur le profil Staff : lieu « 
 
 ## Profil Team Lead (`tle`)
 
-Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : management d'équipe, pas de décisions techniques. L'offre demande 2 ans de management hiérarchique (entretiens individuels, évaluations, rémunération, recrutement). Le CV n'affirme que ce qui est connu : 4 développeurs encadrés et accompagnés chez NEXT (1 an 9 mois), CI/CD et Docker introduits, workflow IA chez autobiz. Ne pas ajouter d'entretiens individuels, d'évaluations ou de recrutement sans confirmation de Karim.
+Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : management d'équipe, pas de décisions techniques. L'offre demande 2 ans de management hiérarchique (entretiens individuels, évaluations, rémunération, recrutement). Le CV n'affirme que ce qui est connu : 4 développeurs encadrés et accompagnés chez NEXT (1 an 9 mois), CI/CD et Docker introduits, workflow IA chez autobiz. Confirmé par Karim (9 déc. 2026) pour NEXT : 1:1 réguliers avec les 4 développeurs, entretiens de recrutement, encadrement de freelances externes (répartition du travail, revue de code, standards). **Non confirmé, ne pas ajouter** : évaluations de performance, rémunération/salaires, onboarding.
 
 ## Modifier le CV
 
