@@ -17,6 +17,14 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 - Cloud : AWS, Azure, et **GCP (utilisé chez NEXT)**.
 - Projet agent : `karimtn/jeff-browser` (public). L'agent n'a pas encore tourné sur de vrais sites avec Playwright : ne pas l'affirmer.
 
+## Profil Architecte Solution (`archi`)
+
+Profil caché pour les postes d'Architecte Solution en ESN / conseil (`#fr-archi`, `#en-archi`), 2 pages. Faits confirmés par Karim (9 déc. 2026) :
+- **NEXT** (mêmes dates que le reste du CV : juin 2020 – févr. 2022) : contribution à des réponses à appels d'offres, dont **celui des solutions digitales des JO Paris 2024** (proposition technique, architecture cible, socle technique de référence pour une solution en marque blanche) ; cadrage et choix structurants ; architecture initiale d'une plateforme produit. **JO Paris 2024 = une réponse à appel d'offres, pas un programme livré.** Ne jamais mentionner l'issue commerciale des AO. NEXT est une société, pas une plateforme.
+- **French Co** : bras droit du chef de projet (en plus du poste de développeur front-end). JO Paris 2024 n'a rien à voir avec French Co.
+- **Secteur public** : un ministère (pays, employeur et période pas encore précisés : ne pas les inventer).
+- Compétences confirmées pour ce profil : C4, ADR, migration et réversibilité, chiffrage, soutenance, OWASP, RGPD, property-based testing.
+
 ## Profil Allemagne (`de`)
 
 Profil caché pour le marché allemand, construit sur le profil Staff : lieu « Tunis · relocalisation en Allemagne », **Blue Card allemande** (spécialiste IT, seuil réduit 2026 : 45 934,20 € brut/an, à revérifier chaque année), anglais comme langue de travail. Son lieu, son autorisation et ses langues viennent de `locv`, `permitv` et `langsv`, ses projets de `pj` et ses compétences IA de `SK.aide`. Le niveau d'allemand n'est pas encore indiqué.
@@ -30,11 +38,11 @@ Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : mana
 1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
 2. Régénérer les PDF (28 fichiers) avec Chrome sans tête :
    ```bash
-   for r in lead staff ia fde swe tljs lnode aipe java de tle fullstack back front; do for l in fr en; do
+   for r in lead staff ia fde swe tljs lnode aipe java de tle archi fullstack back front; do for l in fr en; do
      google-chrome --headless=new --no-sandbox --disable-gpu --no-pdf-header-footer \
        --virtual-time-budget=3000 --print-to-pdf=pdf/$r-$l.pdf "file://$PWD/index.html?print#$l-$r"
    done; done
    ```
-   Les profils IA, FDE, SWE, TLJS, LNODE, AIPE, JAVA, DE et TLE doivent tenir sur **2 pages** ; vérifier le rendu.
+   Les profils IA, FDE, SWE, TLJS, LNODE, AIPE, JAVA, DE, TLE et ARCHI doivent tenir sur **2 pages** ; vérifier le rendu.
    Les profils `fde` (Forward Deployed Engineer) et `swe` (Senior Software Engineer, fait pour l'offre Sanofi) ainsi que `tljs` (Tech Lead Full-Stack JS/TS, fait pour l'offre lemlist) et `lnode` (Lead Full-Stack Engineer Node.js, fait pour l'offre 1GLOBAL Berlin/Lisbonne ; lieu et autorisation propres via `locv`/`permitv`) ainsi que `aipe` (AI Product Engineer, fait pour l'offre d'Édouard Ladroit : marketplace travel, agents LLM, evals) et `java` (Lead Full-Stack Java / Angular, fait pour les offres Java/Angular de Lyon) et `de` (marché allemand) et `tle` (Engineering Team Lead, fait pour l'offre arculus à Munich ; mêmes lieu, autorisation et langues que `de`) sont cachés : pas dans `ORDER`, accessibles par leur adresse (`#fr-fde`, `#en-swe`…). Un profil avec `inc` affiche les éléments dont un tag figure dans `inc`.
 3. Pousser `main`, puis `main:gh-pages` (le site est publié depuis `gh-pages`).
