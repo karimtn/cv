@@ -468,7 +468,6 @@ function render(){
      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/bchinimedkarim/">linkedin.com/in/bchinimedkarim</a></dd>
      <dt>GitHub</dt><dd><a href="https://github.com/karimtn">github.com/karimtn</a></dd>
      <dt>${t.loc}</dt><dd>${v.locv||t.locv}</dd>
-     <dt>${t.permit}</dt><dd>${v.permitv||t.permitv}</dd>
      <dt>${t.langs}</dt><dd>${v.langsv||t.langsv}</dd></dl></aside></section>
   </div></div>
   <div class="band"><div class="wrap"><section id="s-skills"><h4>${t.nav.skills}</h4><div class="skills">${V[role].sk.map(k=>`<div class="sk"><b>${SK[k][lang]}</b><div class="chips">${SK[k].v.map(x=>`<i>${tr(x,lang)}</i>`).join('')}</div></div>`).join('')}</div></section></div></div>
