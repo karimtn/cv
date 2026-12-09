@@ -11,6 +11,7 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 - Java : API REST Spring Boot + JPA (front Angular et app mobile), Jenkins, SonarQube, chez **French Co** (2018–2020), confirmé par Karim. Visible uniquement dans le profil caché `java` (titre French Co surchargé via `tv`). Pas chez Proxym IT.
 
 - **Autorisation de travail** : éligible à la **carte bleue européenne (Passeport Talent)**, sans opposabilité de la situation de l'emploi. **Pas** « salarié qualifié » : Karim n'a pas de diplôme français. Seuil de salaire carte bleue 2026 : 59 373 € brut/an (à revérifier à chaque nouvelle année).
+  **Ne plus l'afficher sur le CV** (décision de Karim, 9 déc. 2026) : la ligne a été retirée du bloc Contact de tous les profils. Le sujet est abordé dans le premier message ou le premier appel. Les données `permitv` restent dans `index.html` pour pouvoir la rétablir.
 - Diplôme : ingénieur ESPRIT (Tunis, 2007–2010). Localisation affichée : Paris (relocalisation en cours).
 - MongoDB : utilisé chez Les Argonautes (avec Node.js).
 - Cloud : AWS, Azure, et **GCP (utilisé chez NEXT)**.
