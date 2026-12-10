@@ -35,7 +35,7 @@ Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : mana
 
 ## Profil EY (`ey`)
 
-Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : Nest.js, DDD, monorepos, AI Act.
+Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : Nest.js, DDD, monorepos, AI Act. Résumé : ne pas présenter Karim comme Tech Lead actuel ; lead chez NEXT (2020 – 2022), ingénieur senior sans le titre chez autobiz, avec sa phrase « même en étant full-stack, je réfléchis toujours en tant que lead » (souhaitée par Karim, 10 déc. 2026).
 
 ## Modifier le CV
 
