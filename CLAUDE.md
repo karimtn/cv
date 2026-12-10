@@ -33,9 +33,13 @@ Profil caché pour le marché allemand, construit sur le profil Staff : lieu « 
 
 Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : management d'équipe, pas de décisions techniques. L'offre demande 2 ans de management hiérarchique (entretiens individuels, évaluations, rémunération, recrutement). Le CV n'affirme que ce qui est connu : 4 développeurs encadrés et accompagnés chez NEXT (1 an 9 mois), CI/CD et Docker introduits, workflow IA chez autobiz. Confirmé par Karim (9 déc. 2026) pour NEXT : 1:1 réguliers avec les 4 développeurs, entretiens de recrutement, encadrement de freelances externes (répartition du travail, revue de code, standards). **Non confirmé, ne pas ajouter** : évaluations de performance, rémunération/salaires, onboarding.
 
+## Profil EY (`ey`)
+
+Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : Nest.js, DDD, monorepos, AI Act.
+
 ## Modifier le CV
 
-1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche.
+1. Les données sont dans `index.html` : `V` (profils), `SK` (compétences, communes à tous les profils), `J` (expériences), `P` (projets), `E` (formation). Les tags (`'ia back'`, `'-ia'` pour exclure un profil) décident où chaque élément s'affiche. Dans `E`, un 3e élément facultatif porte les tags (le certificat Green Digital est exclu de staff, de, fde, swe et archi pour garder leur nombre de pages).
 2. Régénérer les PDF (28 fichiers) avec Chrome sans tête :
    ```bash
    for r in lead staff ia fde swe tljs lnode aipe java de tle archi fullstack back front; do for l in fr en; do
