@@ -23,7 +23,10 @@ Profils cachés (accessibles par son adresse, absent de la liste du site) :
 | Lead Full-Stack Engineer · Node.js (Berlin / Lisbonne, AWS) | `#fr-lnode` · [PDF](pdf/lnode-fr.pdf) | `#en-lnode` · [PDF](pdf/lnode-en.pdf) |
 | Lead Développeur Full-Stack Java / Angular | `#fr-java` · [PDF](pdf/java-fr.pdf) | `#en-java` · [PDF](pdf/java-en.pdf) |
 | Senior Backend & AI Engineer · marché allemand | `#fr-de` · [PDF](pdf/de-fr.pdf) | `#en-de` · [PDF](pdf/de-en.pdf) |
+| Tech Lead Digital Engineering (offre EY, Paris La Défense) | `#fr-ey` · [PDF](pdf/ey-fr.pdf) · [ATS](pdf/ey-fr-ats.pdf) | `#en-ey` · [PDF](pdf/ey-en.pdf) · [ATS](pdf/ey-en-ats.pdf) |
 | Engineering Team Lead · Munich (offre arculus) | `#fr-tle` · [PDF](pdf/tle-fr.pdf) | `#en-tle` · [PDF](pdf/tle-en.pdf) |
+
+Version ATS (une colonne, nom en première ligne, dates sur la ligne du poste, photo conservée) : ajouter `&ats` à l'adresse d'impression, ex. `index.html?print&ats#fr-lead` → [PDF FR](pdf/lead-fr-ats.pdf) · [PDF EN](pdf/lead-en-ats.pdf).
 
 Le site tient dans un seul fichier, `index.html`. Ajoutez le code du profil à la fin de l'adresse pour ouvrir directement le bon CV dans la bonne langue.
 

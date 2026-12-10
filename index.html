@@ -136,6 +136,30 @@ h4{font-size:17px;margin:0 0 8px;color:#12512a}
 h4{break-after:avoid}
 .about p{margin:0 0 7px;max-width:none}.pj h5{font-size:13px}.pj{gap:3px}.edu li span{font-size:11px}.edu b{font-size:12px}.sk b{font-size:11.2px;margin:0;color:#12512a}.prof .sub{margin:3px 0 6px}.kpis div span{font-size:11px}main .band{padding-top:8px}
 }
+
+/* ATS : une colonne, texte simple, photo conservée (index.html?print&ats#fr-lead) */
+body.ats header.top,body.ats .cover,body.ats nav.sec,body.ats footer,body.ats #more,body.ats .dl,body.ats .dlmsg{display:none!important}
+body.ats{background:#fff;color:#111;font-size:11px;line-height:1.4}
+body.ats .profile{background:#fff;color:#111;padding:0}
+body.ats .band{padding:0}
+body.ats .wrap{max-width:820px}
+body.ats .prof{display:block;padding:0;border-radius:0;background:#fff}
+.ats-h{display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:2px solid #12512a;padding:0 0 8px;margin:0 0 4px}
+.ats-h h1{font-size:25px;margin:0;line-height:1.1;color:#111}
+.ats-h .ats-t{font-size:14px;font-weight:600;color:#12512a;margin:2px 0 5px}
+.ats-h p{margin:1px 0;font-size:11px}
+.ats-h img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+body.ats main h4{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#12512a;border-bottom:1px solid #c9d6cc;margin:10px 0 5px;padding-bottom:2px;break-after:avoid}
+body.ats main p{margin:0 0 4px}
+body.ats main ul{margin:2px 0 4px;padding-left:16px}
+body.ats main li{margin:1px 0;break-inside:avoid}
+.ats-j{margin:0 0 6px}
+.ats-j h5,.ats-p h5{font-size:12px;margin:0;break-after:avoid}
+.ats-j .ats-d{font-size:10.8px;color:#444;break-after:avoid}
+.ats-j .ats-team{font-weight:600;font-size:10.8px;margin:3px 0 0;break-after:avoid}
+.ats-p{margin:0 0 5px;break-inside:avoid}
+body.ats a{color:#111;text-decoration:none}
+@media print{body.ats{font-size:10.6px}}
 </style>
 </head>
 <body>
@@ -305,6 +329,18 @@ java:{inc:['java','fullstack'],tags:['Java · Spring Boot','Angular · TypeScrip
      'At NEXT I was <strong>Technical Team Lead</strong> for a team of <strong>4 developers</strong> on two products, including an <strong>Angular</strong> coworking platform: technical and architecture decisions, code review, mentoring developers, and rolling out <strong>CI/CD and Docker</strong> to a team that had neither.',
      'At autobiz since 2022 (TypeScript, Node.js, React, AWS) I drive high-impact work: a rebuild deployed across <strong>13 brands and 10 countries</strong>, a white-label architecture that <strong>launches a country in 2 weeks</strong>, <strong>+30%</strong> online sales. I own team quality: E2E tests, code review, good practices and documentation.']},
  sk:['java','jfront','jci','lead','data','cloud']},
+ey:{inc:['archi','fde','tle','ey'],tags:['Tech Lead','IA générative|Generative AI','Conseil client|Client advisory','AWS · GCP · Azure'],
+ fr:{t:'Tech Lead Digital Engineering',s:'TypeScript · Node.js · React · Cloud · IA générative · Avant-vente',tl:'Un lead qui code, conseille le client et structure l\'usage de l\'IA dans l\'équipe.',
+  k:[['4 devs','encadrés sur deux produits'],['13 marques','10 pays, une seule architecture'],['280 €','économisés par véhicule grâce à l\'IA']],
+  a:['Tech Lead avec <strong>plus de 15 ans</strong> de développement web, front et back, dont près de 2 ans comme <strong>Technical Team Lead</strong> chez NEXT : <strong>4 développeurs</strong> encadrés sur deux produits, choix techniques, revue de code, et mise en place de la <strong>CI/CD et de Docker</strong> dans une équipe qui n\'en avait pas.',
+     'Chez autobiz (TypeScript, Node.js, React, AWS), j\'ai conçu une <strong>architecture en marque blanche</strong> qui sert <strong>13 marques dans 10 pays</strong> et lance un nouveau pays en 2 semaines. J\'y ai intégré l\'IA en production et je l\'ai mesurée : l\'inspection automobile par IA détecte plus de frais que l\'humain dans <strong>62 % des cas</strong>, soit <strong>280 € économisés par véhicule</strong>, validé par tests A/B. J\'ai aussi mis en place un <strong>workflow de développement augmenté par l\'IA</strong> (Claude, MCP).',
+     'Côté conseil, j\'ai contribué chez NEXT à des <strong>réponses à appels d\'offres</strong>, dont celui des <strong>solutions digitales des JO Paris 2024</strong> : proposition technique et architecture cible. Je connais les grands comptes (Sanofi, Novartis) et les clouds <strong>AWS, GCP et Azure</strong>. Je cherche la valeur avant le code : découper, prototyper, mesurer.']},
+ en:{t:'Tech Lead Digital Engineering',s:'TypeScript · Node.js · React · Cloud · Generative AI · Pre-sales',tl:'A hands-on lead who advises clients and structures how the team uses AI.',
+  k:[['4 devs','led across two products'],['13 brands','10 countries, one architecture'],['€280','saved per vehicle with AI']],
+  a:['Tech Lead with <strong>15+ years</strong> of web development, front and back end, including almost 2 years as <strong>Technical Team Lead</strong> at NEXT: led <strong>4 developers</strong> on two products, made the technical decisions, ran code reviews, and rolled out <strong>CI/CD and Docker</strong> to a team that had neither.',
+     'At autobiz (TypeScript, Node.js, React, AWS) I designed a <strong>white-label architecture</strong> serving <strong>13 brands in 10 countries</strong> that launches a new country in 2 weeks. I put AI into production and measured it: the AI vehicle inspection finds more costs than humans in <strong>62% of cases</strong>, saving <strong>€280 per vehicle</strong>, validated with A/B tests. I also introduced an <strong>AI-augmented development workflow</strong> (Claude, MCP).',
+     'On the advisory side, at NEXT I contributed to <strong>tender responses</strong>, including the one for <strong>Paris 2024 Olympic Games digital solutions</strong>: technical proposal and target architecture. I know large accounts (Sanofi, Novartis) and the <strong>AWS, GCP and Azure</strong> clouds. I look for value before code: break it down, prototype, measure.']},
+ sk:['lead','aiprod','archsol','presale','back','front','cloud','qualarch','rgaa','secu'],pj:['White-label multi-brand platform','RAG ad-search system','Web-browsing agent with guardrails']},
 archi:{inc:['archi'],tags:['Architecture cible|Target architecture','Avant-vente|Pre-sales','AWS · GCP · Azure','Secteur public|Public sector'],
  fr:{t:'Architecte Solution',s:'Web · Cloud · API · IA appliquée · Avant-vente',tl:'Du cadrage et de l\'appel d\'offres à l\'architecture en production.',
   k:[['13 marques','10 pays, une seule architecture'],['2 semaines','pour lancer un nouveau pays'],['15+ ans','de conception de systèmes web et cloud']],
@@ -382,6 +418,7 @@ aiprod:{fr:'IA pour la productivité',en:'AI for productivity',v:['Workflow de d
 aws:{fr:'AWS, CI/CD et DevOps',en:'AWS, CI/CD and DevOps',v:['AWS Lambda · SNS (production)|AWS Lambda · SNS (production)','API Gateway · DynamoDB · Cognito (projet CDK)|API Gateway · DynamoDB · Cognito (CDK project)','AWS CDK (IaC)','IAM au moindre privilège|Least-privilege IAM','Docker','GitHub Actions (OIDC)','GitLab CI','Optimisation des coûts cloud|Cloud cost optimisation','Google Cloud (GCP) · Azure']},
 archsol:{fr:'Architecture solution',en:'Solution architecture',v:['Architecture cible|Target architecture','C4','ADR','Conception d\'API et contrats d\'interface|API design and interface contracts','Event-driven (AWS SNS, Lambda)','Serverless AWS|AWS serverless','Architecture multi-marques en marque blanche|White-label multi-brand architecture','Migration et réversibilité|Migration and reversibility','Optimisation des coûts cloud|Cloud cost optimisation']},
 presale:{fr:'Avant-vente',en:'Pre-sales',v:['Réponse à appels d\'offres|Tender responses','Proposition technique|Technical proposal','Cadrage des besoins|Requirements scoping','Chiffrage|Estimation','Soutenance|Bid defence','Socle technique de référence|Reference technical foundation']},
+rgaa:{fr:'Accessibilité, écoconception et observabilité',en:'Accessibility, eco-design and observability',v:['RGAA','Corrections d\'accessibilité|Accessibility fixes','Écoconception (RGESN)|Eco-design (RGESN)','OpenTelemetry','AWS CloudWatch']},
 secu:{fr:'Sécurité et conformité',en:'Security and compliance',v:['OWASP','RGPD|GDPR','IAM au moindre privilège|Least-privilege IAM']},
 qualarch:{fr:'Qualité et spécifications',en:'Quality and specifications',v:['Invariants métier|Business invariants','Specs exécutables|Executable specs','Property-based testing','Playwright (E2E)','Jest','TDD']},
 sector:{fr:'Secteurs',en:'Industries',v:['Secteur public (ministère)|Public sector (ministry)','Santé : POC Hôpitaux de Paris|Healthcare: Hôpitaux de Paris POC','Pharma : Sanofi, Novartis|Pharma: Sanofi, Novartis','Automobile multi-pays|Multi-country automotive']},
@@ -406,6 +443,7 @@ const J=[
   ['','Nouvelles fonctionnalités sur un produit client à fort trafic : <strong>+30 % de ventes en ligne</strong> de véhicules d\'occasion.','New features on a high-traffic customer product: <strong>+30% online used-car sales</strong>.'],
   ['back fullstack archi','<strong>Flux serverless event-driven sur AWS</strong> : topics SNS en pub/sub avec fan-out vers des consommateurs Lambda, pour découpler les services autour des événements véhicules.','<strong>Event-driven serverless flows on AWS</strong>: SNS pub/sub topics fanning out to Lambda consumers, decoupling services around vehicle events.'],
   ['fullstack back front -swe','<strong>Refonte de l\'outil d\'estimation en iframe « vendre ma voiture » : +20 % de ventes.</strong>','<strong>Redesigned the "sell my car" iframe valuation tool: +20% sales.</strong>'],
+  ['ey','<strong>Corrections d\'accessibilité</strong> selon le référentiel <strong>RGAA</strong> sur les sites autobiz.','<strong>Accessibility fixes</strong> following the <strong>RGAA</strong> (French accessibility standard) on autobiz sites.'],
   ['fullstack back ia archi -tle','Réduction de la <strong>facture AWS Lambda</strong> en optimisant l\'impact des filtres sur le temps d\'exécution.','Cut the <strong>AWS Lambda bill</strong> by optimising how filters affect execution time.'],
   ['fullstack back front','Écriture et maintenance de <strong>tests E2E Playwright</strong> sur plusieurs produits et environnements.','Wrote and maintained <strong>Playwright E2E tests</strong> across several products and environments.'],
   ['fullstack front -java -tle','Optimisation d\'un site <strong>Next.js</strong> avec Lighthouse ; correction des re-rendus inutiles (useMemo, useEffect).','Optimised a <strong>Next.js</strong> site with Lighthouse; fixed needless re-renders (useMemo, useEffect).'],
@@ -427,13 +465,13 @@ const J=[
   ['java','<strong>API REST Java / Spring Boot</strong> avec <strong>JPA</strong>, consommées par l\'application Angular et par une application mobile.','<strong>Java / Spring Boot REST APIs</strong> with <strong>JPA</strong>, consumed by the Angular application and a mobile app.'],
   ['java','Intégration continue avec <strong>Jenkins</strong> et analyse de la qualité du code avec <strong>SonarQube</strong>.','Continuous integration with <strong>Jenkins</strong> and code-quality analysis with <strong>SonarQube</strong>.'],
   ['','<strong>API REST Node.js</strong> ; collaboration avec l\'équipe back-end Laravel.','<strong>Node.js REST API</strong>; worked with the Laravel back-end team.'],
-  ['-swe -tljs -lnode -de -tle -archi','Tests unitaires Jasmine, plans de tests, documentation et formation des utilisateurs, en Scrum.','Jasmine unit tests, test plans, documentation and user training, in Scrum.']]}]},
+  ['-swe -tljs -lnode -de -tle -archi -ey','Tests unitaires Jasmine, plans de tests, documentation et formation des utilisateurs, en Scrum.','Jasmine unit tests, test plans, documentation and user training, in Scrum.']]}]},
 {fr:{t:'Développeur Full Stack',w:'Juil. 2013 – janv. 2018',d:'4 ans 7 mois'},en:{t:'Full Stack Developer',w:'Jul 2013 – Jan 2018',d:'4 yrs 7 mos'},co:'Les Argonautes',
  teams:[{b:[
   ['fde archi','<strong>ADV digitales</strong> pour <strong>Sanofi</strong> et <strong>Novartis</strong> (Argolife), intégrées à <strong>Veeva CRM</strong> et <strong>Salesforce</strong> ; <strong>POC pour les Hôpitaux de Paris</strong>.','<strong>Digital Sales Aids (DSA)</strong> for <strong>Sanofi</strong> and <strong>Novartis</strong> (Argolife), integrated with <strong>Veeva CRM</strong> and <strong>Salesforce</strong>, working directly with client teams; <strong>POC for Hôpitaux de Paris</strong>.'],
-  ['-fde -swe -archi','Applications temps réel <strong>Node.js / WebSockets</strong> avec <strong>MongoDB</strong>, applications mobiles Ionic et Angular, applications iPad Salesforce/Veeva.','Real-time <strong>Node.js / WebSockets</strong> apps with <strong>MongoDB</strong>, Ionic and Angular mobile apps, Salesforce/Veeva iPad apps.'],
+  ['-fde -swe -archi -ey','Applications temps réel <strong>Node.js / WebSockets</strong> avec <strong>MongoDB</strong>, applications mobiles Ionic et Angular, applications iPad Salesforce/Veeva.','Real-time <strong>Node.js / WebSockets</strong> apps with <strong>MongoDB</strong>, Ionic and Angular mobile apps, Salesforce/Veeva iPad apps.'],
   ['fde -swe','Applications temps réel <strong>Node.js / WebSockets</strong> avec <strong>MongoDB</strong>, applications mobiles Ionic et Angular, sites Symfony avec API REST.','Real-time <strong>Node.js / WebSockets</strong> apps with <strong>MongoDB</strong>, Ionic and Angular mobile apps, Symfony sites with REST APIs.'],
-  ['-fde -swe -tljs -lnode -de -tle -archi','Module de recherche SOLR, sites Symfony avec API REST, thèmes et plugins WordPress.','SOLR search module, Symfony sites with REST APIs, WordPress themes and plugins.']]}]},
+  ['-fde -swe -tljs -lnode -de -tle -archi -ey','Module de recherche SOLR, sites Symfony avec API REST, thèmes et plugins WordPress.','SOLR search module, Symfony sites with REST APIs, WordPress themes and plugins.']]}]},
 {fr:{t:'Développeur web et mobile',w:'2010 – 2013',d:'appsnsites · Accesstoebusiness'},en:{t:'Web and mobile developer',w:'2010 – 2013',d:'appsnsites · Accesstoebusiness'},co:'Freelance',
  teams:[{b:[['','Applications mobiles HTML5 Android/iOS, applications web riches et API REST. Auparavant, stage ingénieur chez eXo Platform (Java, 2010).','HTML5 Android/iOS mobile apps, rich web applications and REST APIs. Before that, engineering internship at eXo Platform (Java, 2010).']]}]}];
 
@@ -455,15 +493,17 @@ const E=[
 ['Parcours Associate AI Engineer|Associate AI Engineer track','DataCamp · en cours|DataCamp · in progress'],
 ['Elements of AI for Business','Novembre 2025|November 2025'],
 ['Prise en main de l\'API OpenAI|Getting started with the OpenAI API','Octobre 2025|October 2025'],
+['Green Digital Certificate Program (numérique responsable)|Green Digital Certificate Program','INCO Academy et LinkedIn · Septembre 2025|INCO Academy and LinkedIn · September 2025','ey lead fullstack back front ia tljs lnode aipe java tle -staff -de -fde -swe -archi'],
 ['DevOps, Scrum, tests automatisés|DevOps and Scrum · Automated testing','Jasmine, Selenium']];
 
 const $=id=>document.getElementById(id);
 const tr=(s,l)=>{const p=s.split('|');return l==='en'&&p[1]?p[1]:p[0]};
 const has=(tags,v)=>{if(!tags)return true;const t=tags.split(' ');if(t.includes('-'+v))return false;if(!t.some(x=>x[0]!=='-'))return true;if(V[v]&&V[v].inc)return t.some(x=>V[v].inc.includes(x));if(v==='fde')return t.includes('fde')||t.includes('ia');return v==='staff'?t.includes('ia')||t.includes('back'):t.includes(v==='lead'?'fullstack':v)};
 let lang='fr',role='fullstack',expOpen=/print/.test(location.search),DL=null;
+const ATS=/ats/.test(location.search);if(ATS)document.body.classList.add('ats');
 const STANDALONE=!(window.claude&&window.claude.use);
 
-function parse(){const m=(location.hash||'').match(/^#(fr|en)-(lead|staff|ia|fde|swe|tljs|lnode|aipe|java|de|tle|archi|fullstack|back|front)$/);if(m){lang=m[1];role=m[2]}}
+function parse(){const m=(location.hash||'').match(/^#(fr|en)-(lead|staff|ia|fde|swe|tljs|lnode|aipe|java|de|tle|archi|ey|fullstack|back|front)$/);if(m){lang=m[1];role=m[2]}}
 function go(l,r){location.hash=l+'-'+r}
 
 function render(){
@@ -494,8 +534,28 @@ function render(){
   <div class="band"><div class="wrap"><section id="s-skills"><h4>${t.nav.skills}</h4><div class="skills">${V[role].sk.map(k=>`<div class="sk"><b>${SK[k][lang]}</b><div class="chips">${SK[k].v.map(x=>`<i>${tr(x,lang)}</i>`).join('')}</div></div>`).join('')}</div></section></div></div>
   <div class="band"><div class="wrap"><section id="s-exp"><h4>${t.nav.exp}</h4>${shown.join('')}<button class="more" id="more" type="button">${expOpen?t.less:t.all(jobs.length)}</button></section></div></div>
   <div class="band"><div class="wrap"><section id="s-proj"><h4>${t.nav.proj}</h4><div class="projects">${proj.map(p=>`<div class="pj"><span class="st">${tr(p[7],lang)}</span><h5>${lang==='fr'?p[2]:p[3]}</h5><p>${lang==='fr'?p[4]:p[5]}</p><p>${p[6]}</p>${p[8]?`<a href="${p[8]}">${p[8].replace('https://','')}</a>`:''}</div>`).join('')}</div></section></div></div>
-  <div class="band"><div class="wrap"><section id="s-edu"><h4>${t.eduT}</h4><ul class="edu">${E.map(e=>`<li><b>${tr(e[0],lang)}</b><span>${tr(e[1],lang)}</span></li>`).join('')}</ul></section></div></div>`;
+  <div class="band"><div class="wrap"><section id="s-edu"><h4>${t.eduT}</h4><ul class="edu">${E.filter(e=>has(e[2],role)).map(e=>`<li><b>${tr(e[0],lang)}</b><span>${tr(e[1],lang)}</span></li>`).join('')}</ul></section></div></div>`;
+  if(ATS)atsRender(t,v,proj);
   $('foot').textContent=`${t.foot} · ${v.t}`;
+}
+
+function atsRender(t,v,proj){
+  const fr=lang==='fr',strip=x=>x.replace(/<[^>]+>/g,'');
+  const H=fr?{about:'Profil',skills:'Compétences',exp:'Expérience professionnelle',proj:'Projets',edu:'Formation et certifications',langs:'Langues'}:{about:'Summary',skills:'Skills',exp:'Professional experience',proj:'Projects',edu:'Education and certifications',langs:'Languages'};
+  $('prof').innerHTML=`<div class="ats-h"><div><h1>Med Karim Bchini</h1><div class="ats-t">${v.t} — ${v.s}</div>
+   <p>${v.locv||t.locv} | mohkarb@gmail.com | +216 22 976 075 (WhatsApp)</p>
+   <p>linkedin.com/in/bchinimedkarim | github.com/karimtn</p>
+   <p>${H.langs}${fr?' :':':'} ${v.langsv||t.langsv}</p></div><img src="${PHOTO}" alt="Photo de Med Karim Bchini"></div>`;
+  const jobs=J.map(j=>{const h=j.tv&&j.tv[role]?{...j[lang],t:j.tv[role][lang]}:j[lang];
+    const body=j.teams.map(tm=>{const b=tm.b.filter(x=>has(x[0],role));if(!b.length)return '';return (tm.fr?`<div class="ats-team">${tm[lang]}</div>`:'')+`<ul>${b.map(x=>`<li>${strip(fr?x[1]:x[2])}</li>`).join('')}</ul>`}).join('');
+    return `<div class="ats-j"><h5>${h.t} — ${j.co}</h5><div class="ats-d">${h.w} · ${h.d}</div>${body}</div>`}).join('');
+  $('main').innerHTML=`<div class="band"><div class="wrap">
+   <section><h4>${H.about}</h4>${v.a.map(x=>`<p>${strip(x)}</p>`).join('')}</section>
+   <section><h4>${H.skills}</h4>${V[role].sk.map(k=>`<p><b>${SK[k][lang]}${fr?' :':':'}</b> ${SK[k].v.map(x=>tr(x,lang)).join(', ')}</p>`).join('')}</section>
+   <section><h4>${H.exp}</h4>${jobs}</section>
+   <section><h4>${H.proj}</h4>${proj.map(p=>`<div class="ats-p"><h5>${fr?p[2]:p[3]} — ${tr(p[7],lang)}</h5><p>${fr?p[4]:p[5]} ${p[6]}${p[8]?` · ${p[8].replace('https://','')}`:''}</p></div>`).join('')}</section>
+   <section><h4>${H.edu}</h4><ul>${E.filter(e=>has(e[2],role)).map(e=>`<li><b>${tr(e[0],lang)}</b> — ${tr(e[1],lang)}</li>`).join('')}</ul></section>
+  </div></div>`;
 }
 
 document.addEventListener('click',e=>{
