@@ -24,6 +24,7 @@ Profil caché pour les postes d'Architecte Solution en ESN / conseil (`#fr-archi
 - **French Co** : bras droit du chef de projet (en plus du poste de développeur front-end). JO Paris 2024 n'a rien à voir avec French Co.
 - **Secteur public** : un ministère (pays, employeur et période pas encore précisés : ne pas les inventer).
 - Compétences confirmées pour ce profil : C4, ADR, migration et réversibilité, chiffrage, soutenance, OWASP, RGPD, property-based testing.
+- Révision du 11 déc. 2026 (cible : ESN type Capgemini) : bloc autobiz ouvert par les puces d'architecture (marque blanche, event-driven, facture Lambda) via des puces `archi` dédiées et `-archi` sur les versions génériques ; ligne de compétences `archia` (Architecture IA) ajoutée ; ligne `qualarch` retirée de ce profil pour tenir sur 2 pages ; fin du résumé orientée gouvernance (C4, ADR, sécurité, réversibilité, coûts). Pas de certification cloud à ce jour : ne pas en ajouter avant que Karim l'ait obtenue.
 
 ## Profil Allemagne (`de`)
 
