@@ -27,6 +27,10 @@ Profil caché pour les postes d'Architecte Solution en ESN / conseil (`#fr-archi
 - Révision du 11 déc. 2026 (cible : ESN type Capgemini) : bloc autobiz ouvert par les puces d'architecture (marque blanche, event-driven, facture Lambda) via des puces `archi` dédiées et `-archi` sur les versions génériques ; ligne de compétences `archia` (Architecture IA) ajoutée ; ligne `qualarch` retirée de ce profil pour tenir sur 2 pages ; fin du résumé orientée gouvernance (C4, ADR, sécurité, réversibilité, coûts). Pas de certification cloud à ce jour : ne pas en ajouter avant que Karim l'ait obtenue.
 - Version ATS du profil (`?print&ats#fr-archi`) : `pdf/archi-fr-ats.pdf` et `pdf/archi-en-ats.pdf` (2 pages), à régénérer avec les PDF classiques après chaque modification du profil.
 
+## Versions ATS
+
+Une colonne, texte lisible par les filtres automatiques (`?print&ats#<lang>-<profil>`). Existent pour : `lead`, `ey`, `archi`, `ia` (`pdf/<profil>-<lang>-ats.pdf`, 2 pages pour `archi` et `ia`). Les régénérer en même temps que les PDF classiques du profil.
+
 ## Profil Allemagne (`de`)
 
 Profil caché pour le marché allemand, construit sur le profil Staff : lieu « Tunis · relocalisation en Allemagne », **Blue Card allemande** (spécialiste IT, seuil réduit 2026 : 45 934,20 € brut/an, à revérifier chaque année), anglais comme langue de travail. Son lieu, son autorisation et ses langues viennent de `locv`, `permitv` et `langsv`, ses projets de `pj` et ses compétences IA de `SK.aide`. Le niveau d'allemand n'est pas encore indiqué.
