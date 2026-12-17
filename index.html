@@ -400,6 +400,18 @@ front:{tags:['React','Next.js','Core Web Vitals','Accessibilité|Accessibility']
   a:['Front-end JavaScript developer with <strong>15+ years of experience</strong> in React, Next.js, TypeScript and Angular, with a strong focus on <strong>web performance</strong> (Core Web Vitals, Lighthouse) and technical SEO.',
      'At autobiz I led the <strong>React rebuild</strong> of the vehicle trade-in site, deployed across <strong>13 brands and 10 countries</strong> through a white-label solution that <strong>launches a country in 2 weeks</strong>. Redesigning the "sell my car" valuation tool brought <strong>+20%</strong> sales.',
      'I test what I ship (Playwright, Jest, Cypress) and work on the Node.js back end when needed.']},
+ sk:['front','perf','quality','back','ai','lead']},
+tn:{inc:['front'],tags:['React','Next.js','Performance web|Web performance','IA au quotidien|AI every day'],
+ fr:{locv:'Tunis, Tunisie',t:'Développeur Front-End React / Next.js Senior',s:'React · Next.js · TypeScript · Performance web · IA',tl:'Des interfaces rapides et multi-marques, développées avec l\'IA au quotidien.',
+  k:[['13 marques','10 pays, une base de code'],['+20 %','de ventes « vendre ma voiture »'],['2 semaines','pour lancer un nouveau pays']],
+  a:['Développeur front-end JavaScript avec <strong>plus de 15 ans d\'expérience</strong> en React, Next.js, TypeScript et Angular, et une forte culture de la <strong>performance web</strong> (Core Web Vitals, Lighthouse) et du SEO technique.',
+     'Chez autobiz, j\'ai piloté la <strong>refonte en React</strong> du site de reprise de véhicules, déployée sur <strong>13 marques et 10 pays</strong> grâce à une solution en marque blanche qui permet de <strong>lancer un pays en 2 semaines</strong>. La refonte de l\'outil d\'estimation « vendre ma voiture » a apporté <strong>+20 %</strong> de ventes.',
+     'J\'utilise l\'IA tous les jours dans mon <strong>workflow de développement</strong> (Claude, MCP), je teste ce que je livre (Playwright, Jest) et je travaille avec le back-end Node.js quand il le faut.']},
+ en:{locv:'Tunis, Tunisia',t:'Senior React / Next.js Front-End Developer',s:'React · Next.js · TypeScript · Web performance · AI',tl:'Fast, multi-brand interfaces, built with AI every day.',
+  k:[['13 brands','10 countries, one codebase'],['+20%','"sell my car" sales'],['2 weeks','to launch a new country']],
+  a:['Front-end JavaScript developer with <strong>15+ years of experience</strong> in React, Next.js, TypeScript and Angular, with a strong focus on <strong>web performance</strong> (Core Web Vitals, Lighthouse) and technical SEO.',
+     'At autobiz I led the <strong>React rebuild</strong> of the vehicle trade-in site, deployed across <strong>13 brands and 10 countries</strong> through a white-label solution that <strong>launches a country in 2 weeks</strong>. Redesigning the "sell my car" valuation tool brought <strong>+20%</strong> sales.',
+     'I use AI every day in my <strong>development workflow</strong> (Claude, MCP), test what I ship (Playwright, Jest) and work on the Node.js back end when needed.']},
  sk:['front','perf','quality','back','ai','lead']}};
 const ORDER=['lead','staff','ia','fullstack','back','front'];
 
@@ -510,7 +522,7 @@ let lang='fr',role='fullstack',expOpen=/print/.test(location.search),DL=null;
 const ATS=/ats/.test(location.search);if(ATS)document.body.classList.add('ats');
 const STANDALONE=!(window.claude&&window.claude.use);
 
-function parse(){const m=(location.hash||'').match(/^#(fr|en)-(lead|staff|ia|fde|swe|tljs|lnode|aipe|java|de|tle|archi|ey|fullstack|back|front)$/);if(m){lang=m[1];role=m[2]}}
+function parse(){const m=(location.hash||'').match(/^#(fr|en)-(lead|staff|ia|fde|swe|tljs|lnode|aipe|java|de|tle|archi|ey|tn|fullstack|back|front)$/);if(m){lang=m[1];role=m[2]}}
 function go(l,r){location.hash=l+'-'+r}
 
 function render(){
