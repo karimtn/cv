@@ -30,7 +30,7 @@ Profil caché pour les postes d'Architecte Solution en ESN / conseil (`#fr-archi
 
 ## Versions ATS
 
-Une colonne, texte lisible par les filtres automatiques (`?print&ats#<lang>-<profil>`). Existent pour : `lead`, `ey`, `archi`, `ia` (`pdf/<profil>-<lang>-ats.pdf`, 2 pages pour `archi` et `ia`). Les régénérer en même temps que les PDF classiques du profil.
+Une colonne, texte lisible par les filtres automatiques (`?print&ats#<lang>-<profil>`). Existent pour : `lead`, `ey`, `archi`, `ia`, `tn` (`pdf/<profil>-<lang>-ats.pdf`, 2 pages pour `archi` et `ia`). Les régénérer en même temps que les PDF classiques du profil.
 
 ## Profil Allemagne (`de`)
 
@@ -43,6 +43,10 @@ Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : mana
 ## Profil EY (`ey`)
 
 Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : DDD, monorepos, AI Act. Révision du 17 déc. 2026 (offre Tech Lead Fullstack IA, SCRIBE I.S.) : groupes de compétences `eyback` (avec NestJS projet personnel et PostgreSQL) et `eyqual` (SonarQube, OWASP, RGPD, CI/CD, Jenkins) à la place de `back`, `qualarch` et `secu` ; puces French Co SonarQube/Jenkins et plateforme RGPD visibles dans ce profil. PDF classique : 3 pages ; version ATS : 2 pages. Résumé : ne pas présenter Karim comme Tech Lead actuel ; lead chez NEXT (2020 – 2022), ingénieur senior sans le titre chez autobiz, avec sa phrase « même en étant full-stack, je réfléchis toujours en tant que lead » (souhaitée par Karim, 10 déc. 2026).
+
+## Profil Tunis (`tn`)
+
+Profil caché pour les postes basés à Tunis, que Karim vise **pour le moment** en attendant la France (décision du 17 déc. 2026). Construit sur le profil Front-end (`inc:['front']`, mêmes compétences), titre « Développeur Front-End React / Next.js Senior », lieu « Tunis, Tunisie » via `locv`, usage quotidien de l'IA (Claude, MCP) dans le résumé. Fait pour l'annonce de recrutement au Lac 2 (React/Next.js, IA au quotidien, SSR et performance web ; contacts Khaoula Fouzaï et Karima Sassi). SSR non confirmé : ne pas l'affirmer. PDF : `tn-fr.pdf` (3 pages), `tn-fr-ats.pdf` (2 pages), et versions EN.
 
 ## Modifier le CV
 
