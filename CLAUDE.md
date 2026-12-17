@@ -15,6 +15,7 @@ Site en ligne : https://karimtn.github.io/cv/ (ex. `#fr-ia`, `#en-staff`).
 - Diplôme : ingénieur ESPRIT (Tunis, 2007–2010). Localisation affichée : Paris (relocalisation en cours).
 - MongoDB : utilisé chez Les Argonautes (avec Node.js).
 - Cloud : AWS, Azure, et **GCP (utilisé chez NEXT)**.
+- Confirmé par Karim (17 déc. 2026) : **PostgreSQL** utilisé chez autobiz ; **SonarQube** chez French Co pour l'audit de code (avec Jenkins) ; **NestJS** uniquement sur un projet personnel (toujours le préciser) ; chez French Co, développement d'une **plateforme de mise en conformité RGPD** (pas d'autre détail connu). Implication RGPD chez autobiz : trop vague, ne pas l'écrire.
 - Projet agent : `karimtn/jeff-browser` (public). L'agent n'a pas encore tourné sur de vrais sites avec Playwright : ne pas l'affirmer.
 
 ## Profil Architecte Solution (`archi`)
@@ -41,7 +42,7 @@ Fait pour l'offre arculus (Jungheinrich), Team Lead Engineering à Munich : mana
 
 ## Profil EY (`ey`)
 
-Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : Nest.js, DDD, monorepos, AI Act. Résumé : ne pas présenter Karim comme Tech Lead actuel ; lead chez NEXT (2020 – 2022), ingénieur senior sans le titre chez autobiz, avec sa phrase « même en étant full-stack, je réfléchis toujours en tant que lead » (souhaitée par Karim, 10 déc. 2026).
+Profil caché pour l'offre EY « Tech Lead Digital Engineering » (Paris La Défense, déc. 2026) : combine le lead (NEXT, `tle`), l'avant-vente (`archi`) et l'IA dans le développement (`fde`). Confirmé par Karim (10 déc. 2026) : corrections d'accessibilité chez autobiz en appliquant le RGAA ; certificat « Green Digital Certificate Program » (INCO Academy et LinkedIn, 27 sept. 2025 : fondamentaux, principes d'écoconception, coûts environnementaux de l'IA, projet final) ; observabilité avec OpenTelemetry et CloudWatch. Pas encore confirmés : DDD, monorepos, AI Act. Révision du 17 déc. 2026 (offre Tech Lead Fullstack IA, SCRIBE I.S.) : groupes de compétences `eyback` (avec NestJS projet personnel et PostgreSQL) et `eyqual` (SonarQube, OWASP, RGPD, CI/CD, Jenkins) à la place de `back`, `qualarch` et `secu` ; puces French Co SonarQube/Jenkins et plateforme RGPD visibles dans ce profil. PDF classique : 3 pages ; version ATS : 2 pages. Résumé : ne pas présenter Karim comme Tech Lead actuel ; lead chez NEXT (2020 – 2022), ingénieur senior sans le titre chez autobiz, avec sa phrase « même en étant full-stack, je réfléchis toujours en tant que lead » (souhaitée par Karim, 10 déc. 2026).
 
 ## Modifier le CV
 
